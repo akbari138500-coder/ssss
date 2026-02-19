@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/page": "app/page.js",
+  "/(content)/files/page": "app/(content)/files/page.js",
+  "/(content)/reviews/page": "app/(content)/reviews/page.js",
+  "/(content)/news/page": "app/(content)/news/page.js",
+  "/(content)/news/[slug]/page": "app/(content)/news/[slug]/page.js",
+  "/(content)/profile/page": "app/(content)/profile/page.js",
+  "/(content)/hardware/page": "app/(content)/hardware/page.js",
+  "/(content)/ai/page": "app/(content)/ai/page.js"
+}
