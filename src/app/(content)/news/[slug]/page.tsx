@@ -92,13 +92,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
     return {
         title: post.title,
-        description: post.excerpt,
+        description: post.excerpt || undefined,
         alternates: {
             canonical: `/news/${post.slug}`,
         },
         openGraph: {
             title: post.title,
-            description: post.excerpt,
+            description: post.excerpt || undefined,
             url: `/news/${post.slug}`,
             type: "article",
             publishedTime: (post.published_at as string) || undefined,
@@ -115,7 +115,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         twitter: {
             card: "summary_large_image",
             title: post.title,
-            description: post.excerpt,
+            description: post.excerpt || undefined,
             images: [(post.cover_image as string) || "/og-article.png"],
         },
     };
