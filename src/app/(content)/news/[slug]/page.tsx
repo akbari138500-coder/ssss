@@ -14,6 +14,24 @@ interface Props {
     params: Promise<{ slug: string }>;
 }
 
+export async function generateStaticParams() {
+    const slugs = [
+        "unitree-humanoid-robots-2026",
+        "google-ai-password-manager",
+        "anthropic-pentagon-ai-dispute",
+        "spacex-rocket-pollution-study",
+        "aria-climate-early-warning",
+        "galaxy-s26-ultra-review",
+        "nodejs-ai-market-analyzer",
+        "intel-core-ultra-3-rumors",
+        "apple-smart-glasses-leaks",
+    ];
+
+    return slugs.map((slug) => ({
+        slug,
+    }));
+}
+
 /* Demo Post Generator */
 const getDemoPost = (slug: string): Post => {
     const isUnitree = slug.includes("unitree");

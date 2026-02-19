@@ -15,7 +15,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
 
     // Example demo posts (in reality, fetch these from Supabase)
-    const demoSlugs = ["gpt-5-announced", "rtx-5090-review"];
+    const demoSlugs = [
+        "unitree-humanoid-robots-2026",
+        "google-ai-password-manager",
+        "anthropic-pentagon-ai-dispute",
+        "spacex-rocket-pollution-study",
+        "aria-climate-early-warning",
+        "galaxy-s26-ultra-review",
+        "nodejs-ai-market-analyzer",
+        "intel-core-ultra-3-rumors",
+        "apple-smart-glasses-leaks",
+    ];
     const dynamicRoutes = demoSlugs.map((slug) => ({
         url: `${siteUrl}/news/${slug}`,
         lastModified: new Date().toISOString(),
